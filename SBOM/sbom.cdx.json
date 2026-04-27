@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.oberhumer.com/opensource/lzo/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "lzo",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lzo"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.10-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "832e588aacf6710da82b56cc98ed2827a897d9fb870373cb8b08f0fbc8fc5439"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "67f9789b5e6deabe795f2b1f37538d6b60d4dfee90b55b4656dc215b450d5940"
+        }
+      ],
+      "purl": "pkg:rpm/lzo@2.10-1",
+      "type": "library",
+      "version": "2.10-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c0f892943208266f9b6543b3ae308fab6284c5c90e627931446fb49b4221a072"
+        }
+      ],
+      "name": "lzo-2.10.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.oberhumer.com/opensource/lzo/download/lzo-2.10.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lzo-2.10.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.oberhumer.com/opensource/lzo/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "lzo",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lzo"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.10-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "832e588aacf6710da82b56cc98ed2827a897d9fb870373cb8b08f0fbc8fc5439"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "67f9789b5e6deabe795f2b1f37538d6b60d4dfee90b55b4656dc215b450d5940"
+        }
+      ],
+      "purl": "pkg:rpm/lzo@2.10-1",
+      "type": "library",
+      "version": "2.10-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

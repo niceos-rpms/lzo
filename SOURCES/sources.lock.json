@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "lzo-2.10.tar.gz",
+      "gost12": "8b3a7174a2fb566f9ab258ff6fc3b800223ad876f90ee973c5467398d7e00a58",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lzo-2.10.tar.gz",
+      "remote_url": "http://www.oberhumer.com/opensource/lzo/download/lzo-2.10.tar.gz",
+      "sha256": "c0f892943208266f9b6543b3ae308fab6284c5c90e627931446fb49b4221a072",
+      "size": 600622,
+      "token": "http://www.oberhumer.com/opensource/lzo/download/lzo-2.10.tar.gz",
+      "wanted": "lzo-2.10.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lzo",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.10-1",
+    "name": "lzo",
+    "release": "1",
+    "version": "2.10"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lzo.spec",
+    "gost12": "f19b72a0617e6125b168fa008caa11e29943ed4c655bc95996ec1f9242e39385",
+    "preprocessed_sha256": "7fb4e52741ee9df715dc40820aaa2a420d0820eedf0ec7e07cb14d02d6f0080e",
+    "sha256": "832e588aacf6710da82b56cc98ed2827a897d9fb870373cb8b08f0fbc8fc5439"
+  }
+}

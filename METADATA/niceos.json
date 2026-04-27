@@ -1,0 +1,98 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:lzo:lzo:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "zlib-devel"
+    ],
+    "Requires": [
+      "lzo = 2.10-1",
+      "lzo-minilzo = 2.10-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lzo@2.10-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "67f9789b5e6deabe795f2b1f37538d6b60d4dfee90b55b4656dc215b450d5940",
+  "metadata_format": 2,
+  "package_dir": "lzo",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lzo.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lzo-2.10.tar.gz",
+        "gost12": "8b3a7174a2fb566f9ab258ff6fc3b800223ad876f90ee973c5467398d7e00a58",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lzo-2.10.tar.gz",
+        "remote_url": "http://www.oberhumer.com/opensource/lzo/download/lzo-2.10.tar.gz",
+        "sha256": "c0f892943208266f9b6543b3ae308fab6284c5c90e627931446fb49b4221a072",
+        "size": 600622,
+        "token": "http://www.oberhumer.com/opensource/lzo/download/lzo-2.10.tar.gz",
+        "wanted": "lzo-2.10.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.10-1",
+    "gost12": "f19b72a0617e6125b168fa008caa11e29943ed4c655bc95996ec1f9242e39385",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "lzo",
+    "preprocessed_sha256": "7fb4e52741ee9df715dc40820aaa2a420d0820eedf0ec7e07cb14d02d6f0080e",
+    "release": "1",
+    "sha256": "832e588aacf6710da82b56cc98ed2827a897d9fb870373cb8b08f0fbc8fc5439",
+    "summary": "LZO compression library",
+    "url": "http://www.oberhumer.com/opensource/lzo/",
+    "version": "2.10"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.oberhumer.com"
+    ]
+  }
+}
